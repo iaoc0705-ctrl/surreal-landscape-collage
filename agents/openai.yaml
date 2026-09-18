@@ -1,0 +1,4 @@
+interface:
+  display_name: "Surreal Landscape Collage"
+  short_description: "Create bold palette-rotated surreal photo collages"
+  default_prompt: "Use $surreal-landscape-collage to turn this scene into an original, high-impact surreal photo collage."
